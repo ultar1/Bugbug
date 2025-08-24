@@ -1,0 +1,13 @@
+[
+  {
+    "senderKeyId": 800051928,
+    "senderChainKey": {
+      "iteration": 9,
+      "seed": "D4RqD7j7SxgFmmucEtUoCz17lbwLJf20dx3O6MQSeMs="
+    },
+    "senderSigningKey": {
+      "public": "BTEMtxe2wF8XTabq1c8Zok+R8Ysql1QrojUQ2UPlEPZX"
+    },
+    "senderMessageKeys": []
+  }
+]

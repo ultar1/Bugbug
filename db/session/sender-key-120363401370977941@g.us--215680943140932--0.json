@@ -1,0 +1,24 @@
+[
+  {
+    "senderKeyId": 767634744,
+    "senderChainKey": {
+      "iteration": 4,
+      "seed": "16Wp8IAUkitW0yb7zecz5B2rJFZ3g0tsfT26Ov4D/58="
+    },
+    "senderSigningKey": {
+      "public": "BZ+60V+mGF/MVTxjOBhIyvWlHFAuShw7J9TzxwLv0Wpj"
+    },
+    "senderMessageKeys": []
+  },
+  {
+    "senderKeyId": 767634744,
+    "senderChainKey": {
+      "iteration": 2,
+      "seed": "3WEi8EDZYbMl304fhLq7AU718EOnDgn0fRaHeGHqge0="
+    },
+    "senderSigningKey": {
+      "public": "BZ+60V+mGF/MVTxjOBhIyvWlHFAuShw7J9TzxwLv0Wpj"
+    },
+    "senderMessageKeys": []
+  }
+]

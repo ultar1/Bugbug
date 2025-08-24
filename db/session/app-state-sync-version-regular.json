@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "hash": {
+    "type": "Buffer",
+    "data": "uYkUsbgThcMPffjTaLA7Fg48A08SaoPAahUJiebGGEIxZr+04vRqR1ETqw7U6fEE8ZvoD9VMfSNdn5HV+jpgxLzHMlf1JMaE0wT+vZUtBP4shQNrEP1teoJC7hgCWY5Pzkwhdqw+R2URMGeL9pBHf92SUfCY7+/RNJzQLVNs3ro="
+  },
+  "indexValueMap": {
+    "HAhVrWG3qOEuLSgbCCn9oDAzgn0WVQQTUoI8jxdZKeE=": {
+      "valueMac": {
+        "type": "Buffer",
+        "data": "J4wksjNvQWGsZ8oV5UNkwwaSekKDUTf+TJIR0G810Fs="
+      }
+    },
+    "dIwNU4XUDeRAiWax1p97hJxYKf9ThPdtM4GJajtkzeY=": {
+      "valueMac": {
+        "type": "Buffer",
+        "data": "EgmL7XEsdQUzWY2sH1ewE/WTtoHcpOMIj6l9VDOVXvQ="
+      }
+    },
+    "FPPzQZhbOaLB1H2z0MrC7FjY2lbw02fGbgF8ule1Fyk=": {
+      "valueMac": {
+        "type": "Buffer",
+        "data": "1qVuPBnIgChAgglrbqmDqAzFSEe3ZYJql4Gx5f9WthY="
+      }
+    },
+    "msNpFqDKN502q6q72b6t+P5kXzKSIo3aQFy3FJ5Ek3A=": {
+      "valueMac": {
+        "type": "Buffer",
+        "data": "ct6C/q51kDBjKMNxhz7phDBlvpDMry2omRck6GXMbLU="
+      }
+    },
+    "WuPeC7T9i9H1FGeHupOc+jR06l/F2xsl7zafv47QvSE=": {
+      "valueMac": {
+        "type": "Buffer",
+        "data": "OPykgvKb9TH426scRKwT1odb1bVtu31YYaBiMS6CQR4="
+      }
+    }
+  }
+}

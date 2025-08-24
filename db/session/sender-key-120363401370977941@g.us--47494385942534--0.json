@@ -1,0 +1,13 @@
+[
+  {
+    "senderKeyId": 569417444,
+    "senderChainKey": {
+      "iteration": 31,
+      "seed": "JhdcSIZJRloMQzj//GrKub7sm6+NC8k1VLrhFtYpHVU="
+    },
+    "senderSigningKey": {
+      "public": "BReca6TTgIahmfZCTut+EnjZWuE1GFSMpu5i7W+CDctP"
+    },
+    "senderMessageKeys": []
+  }
+]

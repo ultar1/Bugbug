@@ -1,0 +1,13 @@
+[
+  {
+    "senderKeyId": 1041772205,
+    "senderChainKey": {
+      "iteration": 9,
+      "seed": "0gQ0f9JDjpV8BdIdgLvAlS8Ny0mSDrwZ00MmZZnCXNs="
+    },
+    "senderSigningKey": {
+      "public": "BQWOy8L91zliQNyD6FGiVGWsIpzk3ZIFNTZEZ75xzJ02"
+    },
+    "senderMessageKeys": []
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "hash": {
+    "type": "Buffer",
+    "data": "SmeGLX1deWJiS8NuPF2nO5Uq4ClOFPcQWz3UK0GIJSg0AvfF979UPX9VlcGexAJ6lWiQmr3Ky9EP/qEjkQ16TYMKydVrcfN9BXhIMVSNlIG3hVKHXIweyokLPluf9rqQcOfYhht+z0BmwU1RP5Pz15p1N4IufxriCsaXgdKhpio="
+  },
+  "indexValueMap": {
+    "xLZV1VhhIyNLfuNYx3CmP5O9Zd9SrP1LYkwbGas7e/U=": {
+      "valueMac": {
+        "type": "Buffer",
+        "data": "jZnCRN/Fh/XgxoFGNmV8qEuP0+0udsWVEIMUgsSx3hs="
+      }
+    },
+    "vdMfUyqRiYBQ+a0cG6KEQ8NRPYxrcHWdL4CdFtc74wQ=": {
+      "valueMac": {
+        "type": "Buffer",
+        "data": "sPLg0Y4QHrADoMoFE3MBP+6ATmbthBlbHTbgd5GIWXQ="
+      }
+    }
+  }
+}

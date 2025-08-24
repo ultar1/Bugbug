@@ -1,0 +1,16 @@
+[
+  {
+    "senderKeyId": 1324929946,
+    "senderChainKey": {
+      "iteration": 5,
+      "seed": "tGkMj7Eo5zHp2EpMuqNc4G/5yK2mN4ifzUAKwLfzlyM="
+    },
+    "senderSigningKey": {
+      "public": "BTGp7Xu++l+HHH2XnxSvT2gAqTwCtK9thKD1Q+DfyGQJ"
+    },
+    "senderMessageKeys": [
+      {},
+      {}
+    ]
+  }
+]

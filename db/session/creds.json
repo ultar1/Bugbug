@@ -1,0 +1,116 @@
+{
+  "noiseKey": {
+    "private": {
+      "type": "Buffer",
+      "data": "IIuhjt0xm1APCKxJBC5Dwm6ZaAZxl7aYwJ9yw8ILRlM="
+    },
+    "public": {
+      "type": "Buffer",
+      "data": "QL2ZJE/Ya2u3dI4minjA4EeLjYawWh2aCi9huTMNIiA="
+    }
+  },
+  "pairingEphemeralKeyPair": {
+    "private": {
+      "type": "Buffer",
+      "data": "qIzIXhSlym6RT40Vr+DM3DyNlHjJiRO7cP5RuiAKJH0="
+    },
+    "public": {
+      "type": "Buffer",
+      "data": "vBWOMRFdxBAFoUuFcUlnbtPVcVRMNDB7b3a4z/tQZAY="
+    }
+  },
+  "signedIdentityKey": {
+    "private": {
+      "type": "Buffer",
+      "data": "WNsqkOH88wZYdZ9digeARb8UqvmDk8hXw1ZCNmD022U="
+    },
+    "public": {
+      "type": "Buffer",
+      "data": "b8vaxqU2MbVyYFICBgPgYjUwNw7XJqWma8nxvZJx0VE="
+    }
+  },
+  "signedPreKey": {
+    "keyPair": {
+      "private": {
+        "type": "Buffer",
+        "data": "qF5YANlej3+zNtvMLXgwgGNawuinWCUEcviWA/SLgnk="
+      },
+      "public": {
+        "type": "Buffer",
+        "data": "3EkSe3NcuvjWH0875QWVsELgwzWbCfBg1NM7pPh54h4="
+      }
+    },
+    "signature": {
+      "type": "Buffer",
+      "data": "jXnL+KCtalNjPMcoYH1oh1SqCt0+m6PoSdiM+IcQpcraO/piqiZP5z+VHyYN0ci52HGnF/2B4XDDuZN348WNjA=="
+    },
+    "keyId": 1
+  },
+  "registrationId": 187,
+  "advSecretKey": "qr4j5rSTYwFUrL2W6ey/8YGckwrwwq3Kxp5eFJM6qSE=",
+  "processedHistoryMessages": [
+    {
+      "key": {
+        "remoteJid": "48450413003@s.whatsapp.net",
+        "fromMe": true,
+        "id": "A2CEE7A6D3F768CF8D862F1D4CC01F1E"
+      },
+      "messageTimestamp": 1756074825
+    },
+    {
+      "key": {
+        "remoteJid": "48450413003@s.whatsapp.net",
+        "fromMe": true,
+        "id": "4056E9C1E73B694340BCD5C1631DC074"
+      },
+      "messageTimestamp": 1756074826
+    },
+    {
+      "key": {
+        "remoteJid": "48450413003@s.whatsapp.net",
+        "fromMe": true,
+        "id": "07EDB8EEC0B9105C2BA7BBBCAC639A95"
+      },
+      "messageTimestamp": 1756074827
+    }
+  ],
+  "nextPreKeyId": 65,
+  "firstUnuploadedPreKeyId": 65,
+  "accountSyncCounter": 1,
+  "accountSettings": {
+    "unarchiveChats": false
+  },
+  "registered": true,
+  "pairingCode": "PAZINWEB",
+  "me": {
+    "id": "48450413003:3@s.whatsapp.net",
+    "lid": "215680943140932:3@lid",
+    "name": "Vg"
+  },
+  "account": {
+    "details": "CNS2jPIDEMSmrsUGGAEgACgA",
+    "accountSignatureKey": "LfhT18lw99aWD2yElgttfDoXTihXm6wKbShjbzlYtjU=",
+    "accountSignature": "updJD53DuH+7WN+08zSwesnr21af/IWRKkN9AM9wcF0I4BVwKeASIGJrZicn1/+PLTQHlspfc1ws152azI+uDw==",
+    "deviceSignature": "fx+0LsTitnHSZepQYg62jpRfbD+eTQkTGsrK4eyauP+WC8QAJO1ODuMMi+RBtL5X5/uxAOgoafihox6MZlY1gw=="
+  },
+  "signalIdentities": [
+    {
+      "identifier": {
+        "name": "48450413003:3@s.whatsapp.net",
+        "deviceId": 0
+      },
+      "identifierKey": {
+        "type": "Buffer",
+        "data": "BS34U9fJcPfWlg9shJYLbXw6F04oV5usCm0oY285WLY1"
+      }
+    }
+  ],
+  "platform": "android",
+  "routingInfo": {
+    "type": "Buffer",
+    "data": "CAkIAg=="
+  },
+  "lastAccountSyncTimestamp": 1756074824,
+  "lastPropHash": "1iAeMt",
+  "myAppStateKeyId": "AAAAAGME"
+}
